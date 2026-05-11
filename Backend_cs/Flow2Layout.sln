@@ -1,0 +1,35 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34322.80
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{B7E00E89-DBA8-467F-BCED-4B5359EC0F01}") = "Flow2Layout", "Flow2Layout.csproj", "{0E9266EC-229F-4826-8CE2-07E503502110}"
+EndProject
+Project("{B7E00E89-DBA8-467F-BCED-4B5359EC0F01}") = "T2ACore", "..\Backend_cs_T2ACore\T2ACore.csproj", "{7521C5C4-D412-4652-BED8-D37452DE2500}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+		Staging|Any CPU = Staging|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0E9266EC-229F-4826-8CE2-07E503502110}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E9266EC-229F-4826-8CE2-07E503502110}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E9266EC-229F-4826-8CE2-07E503502110}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E9266EC-229F-4826-8CE2-07E503502110}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E9266EC-229F-4826-8CE2-07E503502110}.Staging|Any CPU.ActiveCfg = Staging|Any CPU
+		{0E9266EC-229F-4826-8CE2-07E503502110}.Staging|Any CPU.Build.0 = Staging|Any CPU
+		{7521C5C4-D412-4652-BED8-D37452DE2500}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7521C5C4-D412-4652-BED8-D37452DE2500}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7521C5C4-D412-4652-BED8-D37452DE2500}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7521C5C4-D412-4652-BED8-D37452DE2500}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7521C5C4-D412-4652-BED8-D37452DE2500}.Staging|Any CPU.ActiveCfg = Staging|Any CPU
+		{7521C5C4-D412-4652-BED8-D37452DE2500}.Staging|Any CPU.Build.0 = Staging|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {511F7C8C-49BF-401B-9946-B4540F5D8175}
+	EndGlobalSection
+EndGlobal

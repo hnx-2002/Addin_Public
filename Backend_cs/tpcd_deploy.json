@@ -1,0 +1,105 @@
+{
+  "taskName": "flow2layout",
+  "robotKey": "<企业微信群机器人Key>",
+  "serviceUrl": "http://<发布地址>:<发布端口>/Flow2Layout/login.html",
+  "deployCommands": [
+    {
+      "commandName": "pro",
+      "scripts": [
+        {
+          "canditions": [
+            {
+              "command": "/usr/bin/docker",
+              "params": "ps -a"
+            },
+            {
+              "command": "grep",
+              "params": "-q flow2layout"
+            }
+          ],
+          "execute": {
+            "command": "/usr/bin/docker",
+            "params": "stop flow2layout"
+          }
+        },
+        {
+          "canditions": [
+            {
+              "command": "/usr/bin/docker",
+              "params": "ps -a"
+            },
+            {
+              "command": "grep",
+              "params": "-q flow2layout"
+            }
+          ],
+          "execute": {
+            "command": "/usr/bin/docker",
+            "params": "rm flow2layout"
+          }
+        },
+        {
+          "execute": {
+            "command": "/usr/bin/docker",
+            "params": "build -t flow2layout ."
+          }
+        },
+        {
+          "execute": {
+            "command": "/usr/bin/docker",
+            "params": "run --name flow2layout -p <外部端口>:8080 -d  -v /root/DockerVolumns/flow2layout/ProjectLogs:/app/ProjectLogs   -v /root/Settings/flow2layout/appsettings.Production.json:/app/appsettings.Production.json -e ASPNETCORE_ENVIRONMENT=Production --restart=always flow2layout"
+          }
+        }
+      ]
+    },
+    {
+      "commandName": "stg",
+      "scripts": [
+        {
+          "canditions": [
+            {
+              "command": "/usr/bin/docker",
+              "params": "ps -a"
+            },
+            {
+              "command": "grep",
+              "params": "-q flow2layout"
+            }
+          ],
+          "execute": {
+            "command": "/usr/bin/docker",
+            "params": "stop flow2layout"
+          }
+        },
+        {
+          "canditions": [
+            {
+              "command": "/usr/bin/docker",
+              "params": "ps -a"
+            },
+            {
+              "command": "grep",
+              "params": "-q flow2layout"
+            }
+          ],
+          "execute": {
+            "command": "/usr/bin/docker",
+            "params": "rm flow2layout"
+          }
+        },
+        {
+          "execute": {
+            "command": "/usr/bin/docker",
+            "params": "build -t flow2layout ."
+          }
+        },
+        {
+          "execute": {
+            "command": "/usr/bin/docker",
+            "params": "run --name flow2layout -p 9001:8080 -d  -v /root/DockerVolumns/flow2layout/ProjectLogs:/app/ProjectLogs   -v /root/Settings/flow2layout/appsettings.Staging.json:/app/appsettings.Staging.json -e ASPNETCORE_ENVIRONMENT=Staging --restart=always flow2layout"
+          }
+        }
+      ]
+    }
+  ]
+}
